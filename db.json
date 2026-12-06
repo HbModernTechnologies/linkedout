@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1796547043084,
+      "username": "Idris Haruna bako",
+      "email": "harunabakoidris@gmail.com",
+      "password": "$2a$10$a7h4qrl5FwK3vhIvBFq2G.38ASKDBCVz97qWsroKFcAhBx/TKfLhO"
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "company": "XYZ Ltd",
+      "title": "I quit after 6 months of no salary",
+      "text": "They kept promising next week. I finally walked away for my peace.",
+      "tag": "Delayed Salary",
+      "author": "QuietQuitter_22",
+      "culture": 1,
+      "pay": 1,
+      "boss": 2,
+      "worklife": 1,
+      "date": "06/12/2026",
+      "comments": []
+    },
+    {
+      "id": 2,
+      "company": "ABC Tech",
+      "title": "My boss shouted at me in front of everyone",
+      "text": "I decided my peace is more important than the job.",
+      "tag": "Toxic Boss",
+      "author": "Anonymous",
+      "culture": 2,
+      "pay": 3,
+      "boss": 1,
+      "worklife": 2,
+      "date": "06/12/2026",
+      "comments": [
+        {
+          "author": "Idris Haruna bako",
+          "text": "hahahahah",
+          "date": "06/12/2026"
+        }
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "XYZ Ltd",
+      "industry": "Tech",
+      "location": "Lagos"
+    },
+    {
+      "id": 2,
+      "name": "ABC Tech",
+      "industry": "IT",
+      "location": "Abuja"
+    }
+  ]
+}

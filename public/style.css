@@ -1,0 +1,18 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f4f6f8; color: #222; }
+.logo { font-size: 28px; font-weight: 800; } .logo span { color: #0a66c2; }
+.navbar { background: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.logout-btn { background: #d32f2f; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; margin-left: 10px; }
+.container { max-width: 700px; margin: 20px auto; padding: 0 15px; }
+.hero { background: #0a66c2; color: white; padding: 25px; border-radius: 12px; margin-bottom: 20px; }
+.post-box, .story-card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+input, textarea, select { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 8px; }
+button, .auth-btn { background: #0a66c2; color: white; border: none; padding: 12px; width: 100%; border-radius: 8px; cursor: pointer; font-weight: bold; }
+button:hover { background: #084d92; }
+.auth-container { max-width: 420px; margin: 60px auto; background: white; padding: 30px; border-radius: 14px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); text-align: center; }
+.auth-subtitle { color: #666; margin: 10px 0 20px; } .auth-container form { text-align: left; }
+.auth-container label { font-size: 13px; font-weight: bold; }
+.auth-link { margin-top: 15px; font-size: 14px; } .error { color: red; margin-top: 10px; }
+.tag { background: #ffe4e4; color: #c62828; padding: 4px 10px; border-radius: 20px; font-size: 12px; display: inline-block; margin-top: 8px; }
+.ratings { display: flex; gap: 10px; } .ratings label { font-size: 12px; } .ratings select { padding: 6px; }
+.comment-box { display: flex; gap: 8px; margin-top: 10px; } .comment-box input { flex: 1; } .comment-box button { width: auto; padding: 10px 16px; }

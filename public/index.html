@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkedOut - Why Did You Leave?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <h2 class="logo">Linked<span>Out</span></h2>
+  <div><span id="welcomeUser"></span> <button onclick="logout()" class="logout-btn">Logout</button></div>
+</nav>
+<main class="container">
+  <div class="hero"><h1>Why did you leave?</h1><p>Share your honest story. Help others avoid toxic workplaces.</p></div>
+  <div class="search-box"><input type="text" id="searchInput" placeholder="Search company or story..." onkeyup="filterStories()"></div>
+  <div class="post-box">
+    <h3>Share Your Story (Anonymous)</h3>
+    <input type="text" id="companyName" placeholder="Company Name e.g. XYZ Ltd">
+    <input type="text" id="storyTitle" placeholder="Title e.g. I quit after 6 months of no salary">
+    <textarea id="storyText" rows="4" placeholder="Tell us what happened..."></textarea>
+    <select id="storyTag">
+      <option>Toxic Boss</option><option>Delayed Salary</option><option>Unpaid Overtime</option><option>No Growth</option><option>No Leave</option><option>Disrespect</option>
+    </select>
+    <div class="ratings">
+      <label>Culture <select id="rCulture"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Pay <select id="rPay"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Boss <select id="rBoss"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Work-Life <select id="rWorklife"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+    </div>
+    <button onclick="postStory()">Post Anonymously</button>
+  </div>
+  <h3>Recent Exit Stories</h3>
+  <div id="storiesList"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
