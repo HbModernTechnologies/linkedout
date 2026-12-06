@@ -1,3 +1,24 @@
+:root {
+  --gold: #D4AF37;
+  --gold-light: #FFD700;
+  --black: #0A0A0A;
+  --dark-card: #1A1A1A;
+  --white: #FFFFFF;
+  --light-bg: #FFF9E6;
+  --text-dark: #111111;
+}
+body {
+  background: var(--light-bg);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', sans-serif;
+}
+button, .btn-primary {
+  background: linear-gradient(135deg, #D4AF37, #B8860B) !important;
+  color: #000 !important;
+  border: none !important;
+  border-radius: 10px !important;
+  font-weight: bold !important;
+}
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
 body { background: #f4f6f8; color: #222; }
 .logo { font-size: 28px; font-weight: 800; } .logo span { color: #0a66c2; }
@@ -16,3 +37,5 @@ button:hover { background: #084d92; }
 .tag { background: #ffe4e4; color: #c62828; padding: 4px 10px; border-radius: 20px; font-size: 12px; display: inline-block; margin-top: 8px; }
 .ratings { display: flex; gap: 10px; } .ratings label { font-size: 12px; } .ratings select { padding: 6px; }
 .comment-box { display: flex; gap: 8px; margin-top: 10px; } .comment-box input { flex: 1; } .comment-box button { width: auto; padding: 10px 16px; }
+body.dark { background: #0A0A0A !important; color: #fff !important; }
+body.dark .navbar { background: #000 !important; border-bottom: 2px solid #D4AF37 !important; }

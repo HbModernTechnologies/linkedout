@@ -54,3 +54,27 @@ function logout() {
   window.location.href = 'login.html';
 }
 loadStories();
+const avatarInput = document.getElementById('avatarInput');
+const myAvatar = document.getElementById('myAvatar');
+if (avatarInput) {
+  avatarInput.onchange = () => {
+    const file = avatarInput.files[0];
+    const reader = new FileReader();
+    reader.onload = () => {
+      localStorage.setItem('myAvatar', reader.result);
+      myAvatar.src = reader.result;
+      myAvatar.style.display = 'block';
+    };
+    reader.readAsDataURL(file);
+  };
+  const saved = localStorage.getItem('myAvatar');
+  if (saved) { myAvatar.src = saved; myAvatar.style.display = 'block'; }
+}
+const darkBtn = document.getElementById('darkBtn');
+if (darkBtn) {
+  if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark');
+  darkBtn.onclick = () => {
+    document.body.classList.toggle('dark');
+    localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+  };
+}
